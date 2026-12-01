@@ -31594,11 +31594,23 @@ header.header-transparent.in-full-screen .action-area .menu-btn {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  color: #fff;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
   transition: 0.3s;
 }
+.footer-social a i {
+  color: inherit;
+}
 .footer-social a:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+/* On dark backgrounds (contact page info panel) */
+.contact-info-area-wrapper-p .footer-social a {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+.contact-info-area-wrapper-p .footer-social a:hover {
   background: #fff;
-  color: var(--color-primary, #0b2a4a);
+  color: var(--color-primary);
 }
