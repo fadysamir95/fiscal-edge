@@ -31581,3 +31581,24 @@ header.header-transparent.in-full-screen .action-area .menu-btn {
     font-size: 30px;
   }
 }/*# sourceMappingURL=style.css.map */
+/* Footer social links */
+.footer-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+.footer-social a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  transition: 0.3s;
+}
+.footer-social a:hover {
+  background: #fff;
+  color: var(--color-primary, #0b2a4a);
+}
