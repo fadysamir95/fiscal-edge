@@ -1144,7 +1144,8 @@ select:focus-visible,
 .rts-mega-menu.service-mega-menu-style .menu-feature {
   position: relative;
   display: block;
-  height: calc(100% - 20px);
+  flex: 1 1 auto;
+  margin-bottom: 20px;
   min-height: 280px;
   overflow: hidden;
   border-radius: 5px;
@@ -1219,4 +1220,11 @@ html[lang="ar"] .rts-mega-menu.service-mega-menu-style .menu-feature-link i {
 /* Give the Services chevron room so it doesn't crowd the next nav item. */
 .nav-area ul li.has-dropdown {
   margin-inline-end: 14px;
+}
+
+/* The card's column is a flex container so the card stretches to the height of
+   the two service columns (a percentage height collapsed to the min-height). */
+.rts-mega-menu.service-mega-menu-style .menu-feature-col {
+  display: flex;
+  flex-direction: column;
 }

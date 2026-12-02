@@ -87,6 +87,13 @@
 </head>
 
 <body>
+    <!-- preloader: kept outside <header> so a sticky header (backdrop-filter) cannot shrink its fixed overlay -->
+    <div class="loader-wrapper">
+        <div class="loader fpe-loader">                                 <div class="fpe-loader-hex" aria-hidden="true">                                     <img class="fpe-loader-logo" src="assets/images/logo/fiscal-edge-logo-white.png" alt=""/>                                 </div>                                 <div class="fpe-loader-count">                                     <span class="fpe-loader-percent">0</span><span class="fpe-loader-pct">%</span>                                 </div>                                 <p class="fpe-loader-note">Precision in every number</p>                             </div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- header transparent area start -->
@@ -210,9 +217,9 @@
                                                             </li>
                                                         </ul>
                                                     </div>
-                                                    <div class="col-lg-4">
+                                                    <div class="col-lg-4 menu-feature-col">
                                                         <a href="academic-research.html" class="menu-feature">
-                                                            <img src="assets/images/corporate/academic-research.jpg" alt="Library desk with books, laptop and notebook" loading="lazy" decoding="async">
+                                                            <img src="assets/images/corporate/academic-research-menu.jpg" alt="Library desk with books, laptop and notebook" width="480" height="549" decoding="async">
                                                             <span class="menu-feature-body">
                                                                 <span class="menu-feature-tag">Academic Research</span>
                                                                 <strong class="menu-feature-title">Academic Research Support – Master's &amp; PhD</strong>
@@ -234,11 +241,6 @@
                                 </li>
                             </ul>
                         </nav>
-                        <div class="loader-wrapper">
-                            <div class="loader fpe-loader">                                 <div class="fpe-loader-hex" aria-hidden="true">                                     <img class="fpe-loader-logo" src="assets/images/logo/fiscal-edge-logo-white.png" alt=""/>                                 </div>                                 <div class="fpe-loader-count">                                     <span class="fpe-loader-percent">0</span><span class="fpe-loader-pct">%</span>                                 </div>                                 <p class="fpe-loader-note">Precision in every number</p>                             </div>
-                            <div class="loader-section section-left"></div>
-                            <div class="loader-section section-right"></div>
-                        </div>
                         <div class="action-area">
                             <a href="contact.html" class="rts-btn btn-primary btn-white">Request a Meeting</a>
                             <!-- language switcher: the label and the aria-label are
@@ -267,7 +269,7 @@
                 <div class="hero-bg-video" aria-hidden="true">
                     <video autoplay muted loop playsinline
                            poster="assets/images/banner/08.webp">
-                        <source src="assets/images/banner/01.mp4" type="video/mp4">
+                        <source data-src="assets/images/banner/01.mp4" type="video/mp4">
                     </video>
                 </div>
                 <div class="container">
@@ -960,9 +962,6 @@
                     </li>
                     <li>
                         <a href="services.html" class="main" aria-expanded="false">Services</a>
-                    </li>
-                    <li>
-                        <a href="academic-research.html" class="main" aria-expanded="false">Academic Research</a>
                     </li>
                     <li>
                         <a href="career.html" class="main" aria-expanded="false">Careers</a>

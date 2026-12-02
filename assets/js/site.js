@@ -245,6 +245,28 @@
     });
   }
 
+  /* Hero video: it is ~8 MB, so only fetch it on wide screens with a normal
+     connection and no reduced-motion / data-saver preference. Everywhere else
+     the poster image stays. The <source> carries data-src so nothing downloads
+     until this decides. */
+  function initHeroVideo() {
+    var videos = document.querySelectorAll('.hero-bg-video video');
+    if (!videos.length) return;
+    var conn = navigator.connection || {};
+    var skip = reduceMotion || conn.saveData ||
+      /(^|-)2g$/.test(conn.effectiveType || '') ||
+      window.matchMedia('(max-width: 767px)').matches;
+    videos.forEach(function (v) {
+      if (skip) return;
+      var src = v.querySelector('source[data-src]');
+      if (!src) return;
+      src.src = src.getAttribute('data-src');
+      v.load();
+      var p = v.play();
+      if (p && p.catch) p.catch(function () { /* autoplay blocked: poster stays */ });
+    });
+  }
+
   /* --- Reduced-motion guards (complement the CSS in site.css) --- */
   function initReducedMotion() {
     if (!reduceMotion) return;
@@ -289,6 +311,7 @@
     initWhatsAppFab();
     initContactForm();
     initReducedMotion();
+    initHeroVideo();
     initPreloaderCounter();
   });
 
