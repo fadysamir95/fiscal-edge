@@ -208,6 +208,7 @@ window.FPE_AR = {
   "Fiscal Edge professionals reviewing financial documents together": "أخصائيو Fiscal Edge يراجعون المستندات المالية معًا",
   "Fiscal Edge | Audit, Tax & Advisory Services in Egypt": "Fiscal Edge | خدمات المراجعة والضرائب والاستشارات في مصر",
   "Fiscal Edge — Home": "Fiscal Edge — الرئيسية",
+  "Designed by": "تصميم",
   "Fiscal Edge. All rights reserved.": "Fiscal Edge. جميع الحقوق محفوظة.",
   "For Businesses in Egypt": "للشركات في مصر",
   "For Master's & PhD Researchers": "لطلاب الماجستير والدكتوراه",

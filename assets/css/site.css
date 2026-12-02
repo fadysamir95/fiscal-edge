@@ -1228,3 +1228,21 @@ html[lang="ar"] .rts-mega-menu.service-mega-menu-style .menu-feature-link i {
   display: flex;
   flex-direction: column;
 }
+
+/* Footer "Designed by" credit */
+.designed-by {
+  margin-inline-start: 10px;
+  white-space: nowrap;
+}
+.designed-by-sep {
+  margin-inline-end: 8px;
+  opacity: 0.4;
+}
+.designed-by a {
+  color: var(--color-primary);
+  font-weight: 600;
+  transition: 0.3s;
+}
+.designed-by a:hover {
+  text-decoration: underline;
+}
