@@ -292,6 +292,8 @@ window.FPE_AR = {
   "Not Sure Where to Start?": "لست متأكدًا من أين تبدأ؟",
   "Open Positions": "الوظائف الشاغرة",
   "Open menu": "فتح القائمة",
+  "Guidance, methodological support, and constructive feedback for Master's and PhD researchers at every stage — from topic and proposal development to literature review, data analysis, academic writing, and thesis review.": "إرشاد ودعم منهجي وملاحظات بنّاءة لباحثي الماجستير والدكتوراه في كل مراحل البحث — من اختيار الموضوع وإعداد المقترح إلى مراجعة الدراسات السابقة وتحليل البيانات والكتابة الأكاديمية ومراجعة الرسالة.",
+  "Guidance for Master's and PhD researchers.": "إرشاد ودعم لباحثي الماجستير والدكتوراه.",
   "Opening WhatsApp…": "جارٍ فتح واتساب…",
   "Or explore our": "أو استكشف",
   "Other": "أخرى",
